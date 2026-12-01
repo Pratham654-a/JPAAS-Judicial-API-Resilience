@@ -1,6 +1,6 @@
 # JPAAS — Judicial API Resilience
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24696553.svg)](https://doi.org/10.5281/zenodo.24696553)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715468.svg)](https://doi.org/10.5281/zenodo.24715468)
 
 ## Research Paper
 
@@ -8,7 +8,8 @@
 
 - Author: Pratham Patil
 - Published: December 1, 2026
-- Version: 1.0
+- Latest Zenodo manuscript version: 1.2
+- Repository research package: v1.0 (original experimental archive)
 - Status: Open-access preprint (not peer-reviewed)
 
 ## Research Overview
@@ -26,7 +27,7 @@ a legal technology application for advocates in India.
 - 1,220,000 cumulative evaluations, including repeats
 - Up to 100,000 synthetic judicial records
 - Five simulated API operating conditions
-- 60 selected reproducibility checks
+- 60 selected repeatability checks
 
 ## Key Findings
 
@@ -64,7 +65,11 @@ preparation.
 
 ## Publication
 
-https://doi.org/10.5281/zenodo.24696553
+- Revised manuscript (v1.2): https://doi.org/10.5281/zenodo.24715468
+- Original preprint (v1.0): https://doi.org/10.5281/zenodo.24696553
+- All versions: https://doi.org/10.5281/zenodo.24696552
+
+The revised manuscript is available via Zenodo. The original repository files and release are retained for reproducibility.
 
 ## License
 
